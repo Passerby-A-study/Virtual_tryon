@@ -1,0 +1,308 @@
+{
+  "1": {
+    "inputs": {
+      "mask_grow": 25,
+      "mixed_precision": "fp16",
+      "seed": 646006527890576,
+      "steps": 50,
+      "cfg": 3,
+      "image": [
+        "2",
+        0
+      ],
+      "mask": [
+        "13",
+        1
+      ],
+      "refer_image": [
+        "22",
+        0
+      ]
+    },
+    "class_type": "CatVTONWrapper",
+    "_meta": {
+      "title": "CatVTON Wrapper"
+    }
+  },
+  "2": {
+    "inputs": {
+      "image": "Snipaste_2025-08-15_21-54-00.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "加载全身图像"
+    }
+  },
+  "8": {
+    "inputs": {
+      "images": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "预览图像"
+    }
+  },
+  "11": {
+    "inputs": {
+      "mask": [
+        "13",
+        1
+      ]
+    },
+    "class_type": "LayerMask: MaskPreview",
+    "_meta": {
+      "title": "LayerMask: MaskPreview"
+    }
+  },
+  "13": {
+    "inputs": {
+      "face": false,
+      "hair": false,
+      "glasses": false,
+      "top_clothes": true,
+      "bottom_clothes": false,
+      "torso_skin": false,
+      "left_arm": false,
+      "right_arm": false,
+      "left_leg": false,
+      "right_leg": false,
+      "left_foot": false,
+      "right_foot": false,
+      "detail_method": "VITMatte",
+      "detail_erode": 8,
+      "detail_dilate": 6,
+      "black_point": 0.010000000000000002,
+      "white_point": 0.99,
+      "process_detail": true,
+      "device": "cuda",
+      "max_megapixels": 2,
+      "image": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "LayerMask: HumanPartsUltra",
+    "_meta": {
+      "title": "LayerMask: Human Parts Ultra"
+    }
+  },
+  "19": {
+    "inputs": {
+      "model_name": "GroundingDINO_SwinB (938MB)"
+    },
+    "class_type": "GroundingDinoModelLoader (segment anything)",
+    "_meta": {
+      "title": "GroundingDinoModelLoader (segment anything)"
+    }
+  },
+  "20": {
+    "inputs": {
+      "model_name": "sam_vit_h (2.56GB)"
+    },
+    "class_type": "SAMModelLoader (segment anything)",
+    "_meta": {
+      "title": "SAMModelLoader (segment anything)"
+    }
+  },
+  "21": {
+    "inputs": {
+      "image": "91m9Ut+3NHL._AC_SY550_.jpg"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "加载上衣图像"
+    }
+  },
+  "22": {
+    "inputs": {
+      "prompt": "top clothes",
+      "threshold": 0.30000000000000004,
+      "sam_model": [
+        "20",
+        0
+      ],
+      "grounding_dino_model": [
+        "19",
+        0
+      ],
+      "image": [
+        "21",
+        0
+      ]
+    },
+    "class_type": "GroundingDinoSAMSegment (segment anything)",
+    "_meta": {
+      "title": "GroundingDinoSAMSegment (segment anything)"
+    }
+  },
+  "23": {
+    "inputs": {
+      "images": [
+        "22",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "预览图像"
+    }
+  },
+  "24": {
+    "inputs": {
+      "images": [
+        "28",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "预览图像"
+    }
+  },
+  "25": {
+    "inputs": {
+      "model_name": "sam_vit_h (2.56GB)"
+    },
+    "class_type": "SAMModelLoader (segment anything)",
+    "_meta": {
+      "title": "SAMModelLoader (segment anything)"
+    }
+  },
+  "26": {
+    "inputs": {
+      "model_name": "GroundingDINO_SwinB (938MB)"
+    },
+    "class_type": "GroundingDinoModelLoader (segment anything)",
+    "_meta": {
+      "title": "GroundingDinoModelLoader (segment anything)"
+    }
+  },
+  "27": {
+    "inputs": {
+      "image": "71De-IPZoeL._AC_SX679_.jpg"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "加载裤子图像"
+    }
+  },
+  "28": {
+    "inputs": {
+      "prompt": "pants",
+      "threshold": 0.30000000000000004,
+      "sam_model": [
+        "25",
+        0
+      ],
+      "grounding_dino_model": [
+        "26",
+        0
+      ],
+      "image": [
+        "27",
+        0
+      ]
+    },
+    "class_type": "GroundingDinoSAMSegment (segment anything)",
+    "_meta": {
+      "title": "GroundingDinoSAMSegment (segment anything)"
+    }
+  },
+  "29": {
+    "inputs": {
+      "mask_grow": 25,
+      "mixed_precision": "fp16",
+      "seed": 1059958508053556,
+      "steps": 50,
+      "cfg": 3,
+      "image": [
+        "1",
+        0
+      ],
+      "mask": [
+        "30",
+        1
+      ],
+      "refer_image": [
+        "28",
+        0
+      ]
+    },
+    "class_type": "CatVTONWrapper",
+    "_meta": {
+      "title": "CatVTON Wrapper"
+    }
+  },
+  "30": {
+    "inputs": {
+      "face": false,
+      "hair": false,
+      "glasses": false,
+      "top_clothes": false,
+      "bottom_clothes": true,
+      "torso_skin": false,
+      "left_arm": false,
+      "right_arm": false,
+      "left_leg": false,
+      "right_leg": false,
+      "left_foot": false,
+      "right_foot": false,
+      "detail_method": "VITMatte",
+      "detail_erode": 8,
+      "detail_dilate": 6,
+      "black_point": 0.010000000000000002,
+      "white_point": 0.99,
+      "process_detail": true,
+      "device": "cuda",
+      "max_megapixels": 2,
+      "image": [
+        "1",
+        0
+      ]
+    },
+    "class_type": "LayerMask: HumanPartsUltra",
+    "_meta": {
+      "title": "LayerMask: Human Parts Ultra"
+    }
+  },
+  "31": {
+    "inputs": {
+      "images": [
+        "29",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "预览图像（最终输出）"
+    }
+  },
+  "32": {
+    "inputs": {
+      "filename_prefix": "ComfyUI",
+      "images": [
+        "29",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "保存图像"
+    }
+  },
+  "34": {
+    "inputs": {
+      "mask": [
+        "30",
+        1
+      ]
+    },
+    "class_type": "MaskPreview",
+    "_meta": {
+      "title": "MaskPreview"
+    }
+  }
+}

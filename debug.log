@@ -1,0 +1,133 @@
+2025-07-24 15:48:12,851 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-24 21:44:38,782 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-24 21:44:38,799 - ERROR - JSON ����ʧ�ܣ�Expecting value: line 1 column 1 (char 0)
+2025-07-24 21:48:25,169 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-24 21:54:51,751 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-24 21:54:51,769 - ERROR - ��ɫ���ʧ�ܣ�None
+2025-07-24 22:02:21,217 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-24 22:58:11,836 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 14:56:17,695 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 14:56:17,715 - ERROR - JSON ����ʧ�ܣ�Expecting value: line 1 column 1 (char 0) - ԭʼ����: ```json
+{
+  "skin_tone": "���ɫ",
+  "skin_tone_range": {
+    "rgb": {
+      "r": {"min": 135, "max": 175, "mean": 155},
+      "g": {"min": 115, "max": 155, "mean": 135},
+      "b": {"min": 95, "max": 135, "mean": 115}
+    },
+    "hsv": {
+      "h": {"min": 35, "max": 55, "mean": 45},
+      "s": {"min": 25, "max": 65, "mean": 45},
+      "v": {"min": 95, "max": 135, "mean": 115}
+    }
+  },
+  "error": null
+}
+```
+2025-07-25 15:13:14,580 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 15:18:47,604 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 15:36:18,392 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-25 16:28:07,608 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 11:16:32,496 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 11:36:47,139 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 11:37:07,567 - ERROR - JSON ����ʧ�ܣ�Expecting value: line 1 column 1 (char 0) - ԭʼ����: �����Ǹ����û���̬�����������ɵĸ��Ի��������������棨ʾ�����ݻ��ڼ����û�������ʵ��Ӧ��ʱ���滻Ϊ��ʵ���ݣ���
+
+
+{
+  "outfit_suggestions": {
+    "daily_outfit": {
+      "items": [
+        {
+          "type": "�����������",
+          "color": "����������ɫ��",
+          "material": "�л���",
+          "budget": "150Ԫ",
+          "function": "���μ��ߣ�͸������"
+        },
+        {
+          "type": "ֱͲ�ŷ�ţ�п�",
+          "color": "���Իң�����ɫ��",
+          "material": "����ţ�в�",
+          "budget": "200Ԫ",
+          "function": "�����Ȳ�����"
+        },
+        {
+          "type": "�������ذ�",
+          "color": "���ɫ��ǿ��ɫ��",
+          "material": "��������",
+          "budget": "100Ԫ"
+        }
+      ],
+      "tips": "�����������¶���������ݣ���ǰ��ǿ������"
+    },
+    "social_outfit": {
+      "items": [
+        {
+          "type": "������װ����",
+          "color": "�ҷ�ɫ����ɫ��",
+          "material": "�����ë",
+          "budget": "300Ԫ",
+          "function": "����X������"
+        },
+        {
+          "type": "��˿����ȹ",
+          "color": "����ף�����ɫ��",
+          "material": "19ķ����˿",
+          "budget": "250Ԫ",
+          "function": "���ӹ�����"
+        },
+        {
+          "type": "����������",
+          "color": "���Ľ���ǿ��ɫ��",
+          "material": "ţƤ",
+          "budget": "50Ԫ"
+        }
+      ],
+      "tips": "�����䳤�������Ծ��£�������������ʱ�ж�"
+    },
+    "formal_outfit": {
+      "items": [
+        {
+          "type": "˫�ſ���װ��װ",
+          "color": "�������ɫ��",
+          "material": "������ë",
+          "budget": "400Ԫ",
+          "function": "��ǿȨ����"
+        },
+        {
+          "type": "
+2025-07-26 11:47:16,413 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 11:47:37,827 - ERROR - JSON ����ʧ�ܣ�Expecting ',' delimiter: line 27 column 4 (char 1099) - ԭʼ����: {
+  "outfit_suggestions": {
+    "daily_outfit": {
+      "items": [
+        {"type": "T-shirt", "color": "���", "material": "����", "budget": "50-100Ԫ"},
+        {"type": "���п�", "color": "������", "material": "���", "budget": "80-150Ԫ"},
+        {"type": "�˶�Ь", "color": "��ɫ", "material": "�ϳɸ�", "budget": "100-200Ԫ"}
+      ],
+      "tips": "���T-shirt�뺣���������ʺ��з�ɫ����ɫ�˶�Ь���������10��������ɴ��䣬��������������ۡ�"
+    },
+    "social_outfit": {
+      "items": [
+        {"type": "����", "color": "�����", "material": "������", "budget": "100-200Ԫ"},
+        {"type": "�����", "color": "��ɫ", "material": "����", "budget": "80-150Ԫ"},
+        {"type": "����ƤЬ", "color": "��ɫ", "material": "��Ƥ", "budget": "150-300Ԫ"}
+      ],
+      "tips": "����̳���������������ɫ���������������ɫƤЬ���������ʸУ�15��������ɡ�"
+    },
+    "formal_outfit": {
+      "items": [
+        {"type": "��װ����", "color": "����", "material": "��ë���", "budget": "300-500Ԫ"},
+        {"type": "��װ��", "color": "��ɫ", "material": "����", "budget": "100-200Ԫ"},
+        {"type": "��װƤЬ", "color": "��ɫ", "material": "��Ƥ", "budget": "200-400Ԫ"}
+      ],
+      "tips": "������װ�����ɫ������רҵ����ɫƤЬ������������ǰ�Դ���15��������ɡ�"
+    }
+  }
+2025-07-26 13:04:22,582 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 13:18:22,732 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 13:24:52,340 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 13:35:34,150 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 13:35:59,515 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2025-07-26 13:36:50,920 - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
